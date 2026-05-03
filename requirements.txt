@@ -2,7 +2,7 @@ streamlit>=1.33
 pydantic>=2.6
 
 # LangChain
-langchain>=0.2
+langchain==0.3.26
 langchain-community>=0.2
 langchain-openai>=0.1
 langchain-groq>=0.1

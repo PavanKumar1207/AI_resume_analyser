@@ -123,6 +123,9 @@ LLM_TEMPERATURE = 0.2
 
 ## Troubleshooting
 
+- **LangChain import error in deployment**
+  - If you see `ModuleNotFoundError: No module named 'langchain.text_splitter'`, pin `langchain==0.3.26` in `requirements.txt` and redeploy.
+
 - **Groq error `tool_use_failed` / function calling issues**
   - The app avoids Groq tool-calling for structured output and instead asks for JSON and parses it locally.
   - If you still see parsing failures, try:
